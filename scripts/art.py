@@ -85,7 +85,7 @@ def font_css():
     chars = "".join(sorted(USED_TEXT | set(" ")))
     rules = []
     for weight in (400, 700):
-        f = TTFont(FONTS / f"jetbrains-mono-latin-{weight}-normal.woff2")
+        f = TTFont(FONTS / f"jetbrains-mono-latin-{weight}-normal.woff2", recalcTimestamp=False)  # same bytes every run
         opts = subset.Options()
         opts.flavor = "woff2"
         opts.layout_features = []  # no ligatures: what is written is what renders
