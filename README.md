@@ -38,10 +38,10 @@ Designed and built the core of an ephemeral-environments platform on GCP. Every 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/work-agents-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="./assets/work-agents-light.svg">
-  <img src="./assets/work-agents-light.svg" width="100%" alt="Diagram: engineers on a platform team work from one shared Claude Code workspace with reusable agent skills, MCP servers, and CI quality gates.">
+  <img src="./assets/work-agents-light.svg" width="100%" alt="Diagram: engineers on a platform team worked from one shared Claude Code workspace with reusable agent skills, MCP servers, and CI quality gates.">
 </picture>
 
-Built the Claude Code workspace a platform engineering team works from: reusable agent skills, MCP servers, and CI quality gates. I was also the person the team turned to for generative AI.
+Built the Claude Code workspace a platform engineering team worked from: reusable agent skills, MCP servers, and CI quality gates. I was also the person the team turned to for generative AI.
 
 <code>Claude&nbsp;Code</code> <code>MCP</code> <code>Agent&nbsp;Skills</code>
 
@@ -61,7 +61,7 @@ Led the production rollout of an MCP server that lets teams enable PostgreSQL ch
 
 Apps and systems I built or co-built, for clients and for myself.
 
-### Mobile apps on both&nbsp;stores
+### Mobile apps shipped to both&nbsp;stores
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/work-mobile-dark.svg">
@@ -69,7 +69,7 @@ Apps and systems I built or co-built, for clients and for myself.
   <img src="./assets/work-mobile-light.svg" width="100%" alt="Two phones. NutriCoach: a meal photo is scanned and logged, and its protein, carbs, and fat rings fill. An art marketplace: a gallery of artworks scrolls and one is saved to favorites.">
 </picture>
 
-**NutriCoach** is a nutrition and training tracker I built as its sole developer: snap a meal and it gets logged, and an optional coaching chat runs on Claude. [App&nbsp;Store](https://apps.apple.com/cl/app/nutricoach-calor%C3%ADas-y-entreno/id6790234920) · [Google&nbsp;Play](https://play.google.com/store/apps/details?id=cl.nutricoach.app)
+**NutriCoach** was a nutrition and training tracker I built as its sole developer and shipped to the App Store and Google Play: snap a meal and it got logged, with an optional coaching chat on Claude.
 
 <code>React&nbsp;Native</code> <code>Expo</code> <code>NestJS</code> <code>Prisma</code> <code>Claude&nbsp;API</code>
 

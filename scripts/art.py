@@ -439,7 +439,7 @@ def ephemeral(t):
 
 
 # ---------------------------------------------------------------- 2. AI-agent workspace
-AGT_LABEL = ("Diagram: engineers on a platform team work from one shared Claude Code workspace with reusable "
+AGT_LABEL = ("Diagram: engineers on a platform team worked from one shared Claude Code workspace with reusable "
              "agent skills, MCP servers, and CI quality gates.")
 
 

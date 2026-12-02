@@ -2,13 +2,13 @@
 
 This repo is **Alejandro's GitHub profile README** (`github.com/Alejandrehl`).
 GitHub renders `README.md` on the profile landing page. It's branding, not a product: the only
-"build" is the snake workflow. Edit with rigor, commit straight to `main`, push → it's live.
+"build" is the snake workflow. Edit with rigor, commit on a local branch, have it reviewed, fast-forward to `main`, push → it's live.
 
 ## What it is (and what it is NOT)
 
 - **Artifacts:** `README.md` (the profile card) · `assets/{hero,work-ephemeral,work-agents,work-cdc,work-mobile,work-erp,work-postal,cta}-{dark,light}.svg`
   (animated art, embedded via `<picture>` with `prefers-color-scheme`) · `scripts/art.py` (generates every SVG;
-  edit it, never the SVGs by hand: `python3 scripts/art.py`, needs `fonttools` + `brotli`) · `scripts/fonts/`
+  edit it, never the SVGs by hand: `~/.venvs/kainext-pdf/bin/python scripts/art.py`, needs `fonttools` + `brotli`) · `scripts/fonts/`
   (JetBrains Mono, OFL-1.1, subset and embedded in each SVG) · `.github/workflows/snake.yml` (the snake).
 - **`art.py` gates:** it stops if any text colour is below 4.5:1 (WCAG AA) on its theme's backgrounds, or if
   a `<picture>` in the README is missing a theme or its `alt` differs from the SVG's label.
@@ -65,7 +65,7 @@ GitHub renders `README.md` on the profile landing page. It's branding, not a pro
   never Staff/Principal.
 - **Brand site:** alehernandez.cl (his own company). Legal data (tax ID, deed) never goes in this
   public repo.
-- **Named on purpose (operator, 14-11-2026):** only his own products, **NutriCoach** (with its store links)
+- **Named on purpose (operator, 14-11-2026):** only his own products, **NutriCoach** (in the past tense and without links: it was shut down on 27-11-2026)
   and **micodigopostal.fun**. Never named: his employers, his consultancy, his former bank employer, any
   other side product or tool, the ERP's client, and the art marketplace. The vault's leak patterns enforce
   this.
@@ -86,6 +86,6 @@ GitHub renders `README.md` on the profile landing page. It's branding, not a pro
 
 ## Workflow
 
-Edit `README.md` and/or `scripts/art.py` → `python3 scripts/art.py` → check the render in light and dark,
-desktop and mobile (badges, links, art at its final frame) → `git commit` → `git push origin main`.
+Edit `README.md` and/or `scripts/art.py` → `~/.venvs/kainext-pdf/bin/python scripts/art.py` → check the render in light and dark,
+desktop and mobile (badges, links, art at its final frame) → `git commit` on a local branch → independent review → fast-forward `main` → `git push origin main`.
 The profile updates instantly. Badges use shields.io (inline, no dependencies).
